@@ -1,0 +1,35 @@
+body {font-family: 'courier New';
+            font-size:20px;
+            font-variant:small-caps;
+            font-style:italic;
+            background-color: lightblue;
+            margin: 0;
+            padding: 20px;
+            color: #2c3e50;
+            line-height: 1.6em;
+           
+}
+
+    h1 {color: blueviolet;}
+    p{
+        line-height: 1.6em;
+        color:rgb(14, 14,13)
+    }
+    
+    nav {
+  background: #2c3e50;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #9b59b6;
+}
